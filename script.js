@@ -1,3 +1,47 @@
+// ===== Language switch =====
+let currentLang = 'en';
+
+function switchLanguage(lang) {
+    currentLang = lang;
+    
+    // Update lang buttons
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    
+    // Update html lang attribute
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    
+    // Update all elements with data-en and data-zh attributes
+    document.querySelectorAll('[data-en][data-zh]').forEach(el => {
+        const text = lang === 'zh' ? el.dataset.zh : el.dataset.en;
+        if (el.children.length === 0 || el.tagName === 'P' || el.tagName === 'SPAN' || el.tagName === 'DIV') {
+            el.innerHTML = text;
+        } else {
+            el.textContent = text;
+        }
+    });
+    
+    // Save preference
+    localStorage.setItem('preferred-lang', lang);
+}
+
+// Init language from localStorage
+document.addEventListener('DOMContentLoaded', () => {
+    const savedLang = localStorage.getItem('preferred-lang');
+    if (savedLang && savedLang !== currentLang) {
+        switchLanguage(savedLang);
+    }
+});
+
+// Language switch click handler
+document.getElementById('langSwitch').addEventListener('click', (e) => {
+    const btn = e.target.closest('.lang-btn');
+    if (btn && !btn.classList.contains('active')) {
+        switchLanguage(btn.dataset.lang);
+    }
+});
+
 // ===== Navbar scroll =====
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
@@ -47,14 +91,22 @@ const metricsObs = new IntersectionObserver(entries => {
 const metrics = document.querySelector('.hero-metrics');
 if (metrics) metricsObs.observe(metrics);
 
-// ===== Publication filters =====
+// ===== Publication filters (year + CCF) =====
 document.querySelectorAll('.chip').forEach(btn => {
     btn.addEventListener('click', () => {
         document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const f = btn.dataset.filter;
         document.querySelectorAll('.pub').forEach(p => {
-            const show = f === 'all' || p.dataset.year === f;
+            let show = false;
+            if (f === 'all') {
+                show = true;
+            } else if (f === 'ccf-a' || f === 'ccf-b') {
+                show = p.dataset.ccf === f;
+            } else {
+                // Year filter
+                show = p.dataset.year === f;
+            }
             p.classList.toggle('hidden', !show);
             if (show) {
                 p.style.opacity = '0';
