@@ -4,97 +4,115 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yifan Zeng | 曾轶凡</title>
-    <meta name="description" content="Yifan Zeng (曾轶凡) - M.S. student at Sun Yat-sen University, researching AI fairness, network security, and cognitive science.">
+    <meta name="description" content="Yifan Zeng (曾轶凡) — M.S. in Computer Science at Sun Yat-sen University. Research on AI Fairness, Cognitive Science, and Network Security.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
+
+    <!-- ===== Navbar ===== -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">YZ</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+        <div class="nav-inner">
+            <a href="#" class="logo">YZ<span>.</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <button class="hamburger" id="hamburger" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-container">
-            <div class="hero-text">
-                <p class="hero-greeting">Hello, I'm</p>
-                <h1 class="hero-name">Yifan Zeng <span class="hero-name-cn">曾轶凡</span></h1>
-                <p class="hero-title">M.S. Student in Computer Science</p>
-                <p class="hero-affiliation">
-                    <i class="fas fa-university"></i>
-                    Sun Yat-sen University (中山大学)
+    <!-- ===== Hero ===== -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">👋 Welcome to my homepage</div>
+                <h1>Yifan Zeng</h1>
+                <p class="hero-cn">曾轶凡</p>
+                <p class="hero-desc">
+                    M.S. Student in <strong>Computer Science &amp; Technology</strong><br>
+                    <span class="hero-school"><i class="fas fa-building-columns"></i> Sun Yat-sen University (中山大学)</span>
                 </p>
-                <div class="hero-links">
-                    <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" class="btn btn-primary" target="_blank">
+                <div class="hero-buttons">
+                    <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" target="_blank" class="btn btn-primary">
                         <i class="fas fa-graduation-cap"></i> Google Scholar
                     </a>
-                    <a href="https://github.com/yfyifanzeng" class="btn btn-outline" target="_blank">
+                    <a href="https://github.com/zengyfan" target="_blank" class="btn btn-ghost">
                         <i class="fab fa-github"></i> GitHub
                     </a>
-                    <a href="mailto:zengyf39@mail2.sysu.edu.cn" class="btn btn-outline">
+                    <a href="mailto:zengyf39@mail2.sysu.edu.cn" class="btn btn-ghost">
                         <i class="fas fa-envelope"></i> Email
                     </a>
                 </div>
             </div>
-            <div class="hero-avatar">
-                <div class="avatar-placeholder">
-                    <i class="fas fa-user"></i>
-                    <p>Your Photo</p>
+            <div class="hero-photo">
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Your Photo</span>
+                    </div>
+                    <!-- 替换为: <img src="assets/avatar.jpg" alt="Yifan Zeng"> -->
                 </div>
-                <!-- 替换为你的照片: <img src="assets/avatar.jpg" alt="Yifan Zeng"> -->
             </div>
         </div>
-        <div class="hero-stats">
-            <div class="stat-item">
-                <span class="stat-number" data-target="12">0</span>
-                <span class="stat-label">Publications</span>
+        <div class="hero-metrics">
+            <div class="metric">
+                <div class="metric-num" data-target="12">0</div>
+                <div class="metric-label">Publications</div>
             </div>
-            <div class="stat-item">
-                <span class="stat-number" data-target="28">0</span>
-                <span class="stat-label">Citations</span>
+            <div class="metric-divider"></div>
+            <div class="metric">
+                <div class="metric-num" data-target="28">0</div>
+                <div class="metric-label">Citations</div>
             </div>
-            <div class="stat-item">
-                <span class="stat-number" data-target="4">0</span>
-                <span class="stat-label">h-index</span>
+            <div class="metric-divider"></div>
+            <div class="metric">
+                <div class="metric-num" data-target="4">0</div>
+                <div class="metric-label">h-index</div>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+                <div class="metric-num" data-target="3">0</div>
+                <div class="metric-label">Internships</div>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- About Section -->
+    <!-- ===== About ===== -->
     <section class="section" id="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
                     <p>
                         I am a Master's student in the <strong>School of Computer Science and Engineering</strong> at 
-                        <strong>Sun Yat-sen University (中山大学)</strong>. My research interests span across 
-                        <strong>AI Fairness</strong>, <strong>Cognitive Science</strong>, <strong>Network Security</strong>, 
-                        and <strong>Large Language Models</strong>.
+                        <strong>Sun Yat-sen University</strong>. My research spans across AI Fairness, Cognitive Science, 
+                        Network Security, and Large Language Models.
                     </p>
                     <p>
-                        My work focuses on understanding and mitigating biases in AI systems, exploring cultural cognition in LLMs, 
-                        and developing robust intrusion detection systems using federated learning and deep generative models.
+                        I focus on understanding and mitigating biases in AI systems, exploring cultural cognition in LLMs, 
+                        and building robust intrusion detection systems with federated learning and deep generative models.
                     </p>
                 </div>
-                <div class="research-interests">
-                    <h3>Research Interests</h3>
-                    <div class="interest-tags">
+                <div class="about-tags animate-on-scroll">
+                    <h3><i class="fas fa-flask"></i> Research Interests</h3>
+                    <div class="tags-wrap">
                         <span class="tag">AI Fairness & Bias</span>
                         <span class="tag">Large Language Models</span>
                         <span class="tag">Cognitive Science</span>
@@ -109,149 +127,60 @@
         </div>
     </section>
 
-    <!-- Publications Section -->
-    <section class="section section-alt" id="publications">
+    <!-- ===== Experience ===== -->
+    <section class="section section-tinted" id="experience">
         <div class="container">
-            <h2 class="section-title">Publications</h2>
-            <p class="section-subtitle">
-                <i class="fas fa-chart-bar"></i> 28 Citations · h-index: 4 · 
-                <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" target="_blank">Google Scholar Profile</a>
-            </p>
-            
-            <div class="pub-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="2025">2025</button>
-                <button class="filter-btn" data-filter="2024">2024</button>
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <h2>Experience</h2>
             </div>
+            <div class="timeline">
 
-            <div class="publications-list">
-
-                <!-- Paper 1 -->
-                <div class="pub-card" data-year="2024">
-                    <div class="pub-year-badge">2024</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">HistoLens: An LLM-Powered Framework for Multi-Layered Analysis of Historical Texts — A Case Application of Yantie Lun</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong></p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> ICML 2025 Workshop NewInML</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 9 citations</span>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-logo tencent">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-top">
+                                <h3>Tencent · 腾讯</h3>
+                                <span class="timeline-badge latest">Latest</span>
+                            </div>
+                            <p class="timeline-role">WeChat Group (微信事业群)</p>
+                            <p class="timeline-detail">Intern at one of the world's largest social and communication platforms, contributing to products that serve over a billion users.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Paper 2 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">Quantifying Risk Propensities of Large Language Models: Ethical Focus and Bias Detection through Role-Play</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong>, L Kairong, F Dong, P Zheng</p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 5 citations</span>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-logo iflytek">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-top">
+                                <h3>iFLYTEK · 科大讯飞</h3>
+                            </div>
+                            <p class="timeline-role">South China AI Research Institute (华南人工智能研究院)</p>
+                            <p class="timeline-detail">Worked on cutting-edge AI research at one of China's leading AI and speech technology companies.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Paper 3 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">QuantMCP: Grounding Large Language Models in Verifiable Financial Reality</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong></p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> ICML 2025 Workshop NewInML</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 5 citations</span>
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-logo gffund">
+                            <i class="fas fa-chart-pie"></i>
                         </div>
-                    </div>
-                </div>
-
-                <!-- Paper 4 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">CSAGC-IDS: A dual-module deep learning network intrusion detection model for complex and imbalanced data</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong></p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> arXiv preprint arXiv:2505.14027</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 5 citations</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 5 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">Structuralist Approach to AI Literary Criticism: Leveraging Greimas Semiotic Square for Large Language Models</h3>
-                        <p class="pub-authors">F Dong, <strong>Y Zeng</strong>, Y Sang, H Shen</p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 2 citations</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 6 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">A Federated Learning Network Intrusion Detection System for Multiple Imbalances</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong>, P Zheng, J Li</p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> ICASSP 2025 — IEEE International Conference on Acoustics, Speech and Signal Processing</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> 2 citations</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 7 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">Towards Culturally Fair Multimodal Generation: Quantifying and Mitigating Orientalist Biases in Text-to-Visual Models</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong>, F Dong, J Zhao, P Zheng, J Li, H Zhou</p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> Proceedings of the 33rd ACM International Conference on Multimedia (ACM MM), 11434-11442</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> Cited</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 8 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">C²BNVAE: Dual-Conditional Deep Generation of Network Traffic Data for Network Intrusion Detection System Balancing</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong></p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> ICML 2025 Workshop NewInML</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> Cited</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 9 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">A Contrastive Federated Semi-Supervised Learning Intrusion Detection Framework for Internet of Robotic Things</h3>
-                        <p class="pub-authors"><strong>Y Zeng</strong></p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> arXiv preprint arXiv:2505.06636</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> Cited</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Paper 10 -->
-                <div class="pub-card" data-year="2025">
-                    <div class="pub-year-badge">2025</div>
-                    <div class="pub-content">
-                        <h3 class="pub-title">Unveiling Cultural Cognition in AI: A Systematic Investigation of Horizontal-Vertical Individualism-Collectivism Traits in Large Language Models</h3>
-                        <p class="pub-authors">X Tang, <strong>Y Zeng</strong>, F Dong</p>
-                        <p class="pub-venue"><i class="fas fa-bookmark"></i> Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
-                        <div class="pub-meta">
-                            <span class="pub-citations"><i class="fas fa-quote-right"></i> Cited</span>
+                        <div class="timeline-body">
+                            <div class="timeline-top">
+                                <h3>GF Fund · 广发基金</h3>
+                            </div>
+                            <p class="timeline-role">Information Technology Department (信息技术部)</p>
+                            <p class="timeline-detail">Developed technology solutions in the information technology division of one of China's major asset management companies.</p>
                         </div>
                     </div>
                 </div>
@@ -260,115 +189,228 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
+    <!-- ===== Publications ===== -->
+    <section class="section" id="publications">
         <div class="container">
-            <h2 class="section-title">Projects</h2>
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <h2>Publications</h2>
+                <p class="section-desc">
+                    28 Citations · h-index 4 · 
+                    <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" target="_blank">
+                        Full list on Google Scholar <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                </p>
+            </div>
+
+            <div class="pub-filters">
+                <button class="chip active" data-filter="all">All</button>
+                <button class="chip" data-filter="2025">2025</button>
+                <button class="chip" data-filter="2024">2024</button>
+            </div>
+
+            <div class="pub-list">
+
+                <article class="pub animate-on-scroll" data-year="2024">
+                    <span class="pub-year">2024</span>
+                    <div class="pub-info">
+                        <h3>HistoLens: An LLM-Powered Framework for Multi-Layered Analysis of Historical Texts — A Case Application of Yantie Lun</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong></p>
+                        <p class="pub-venue">ICML 2025 Workshop NewInML</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 9</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>Quantifying Risk Propensities of Large Language Models: Ethical Focus and Bias Detection through Role-Play</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong>, L Kairong, F Dong, P Zheng</p>
+                        <p class="pub-venue">Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 5</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>QuantMCP: Grounding Large Language Models in Verifiable Financial Reality</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong></p>
+                        <p class="pub-venue">ICML 2025 Workshop NewInML</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 5</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>CSAGC-IDS: A dual-module deep learning network intrusion detection model for complex and imbalanced data</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong></p>
+                        <p class="pub-venue">arXiv preprint arXiv:2505.14027</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 5</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>Structuralist Approach to AI Literary Criticism: Leveraging Greimas Semiotic Square for Large Language Models</h3>
+                        <p class="pub-authors">F Dong, <strong>Y Zeng</strong>, Y Sang, H Shen</p>
+                        <p class="pub-venue">Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 2</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>A Federated Learning Network Intrusion Detection System for Multiple Imbalances</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong>, P Zheng, J Li</p>
+                        <p class="pub-venue">ICASSP 2025 — IEEE International Conference on Acoustics, Speech and Signal Processing</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> 2</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>Towards Culturally Fair Multimodal Generation: Quantifying and Mitigating Orientalist Biases in Text-to-Visual Models</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong>, F Dong, J Zhao, P Zheng, J Li, H Zhou</p>
+                        <p class="pub-venue">ACM International Conference on Multimedia (ACM MM 2025), 11434-11442</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> —</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>C²BNVAE: Dual-Conditional Deep Generation of Network Traffic Data for Network Intrusion Detection System Balancing</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong></p>
+                        <p class="pub-venue">ICML 2025 Workshop NewInML</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> —</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>A Contrastive Federated Semi-Supervised Learning Intrusion Detection Framework for Internet of Robotic Things</h3>
+                        <p class="pub-authors"><strong>Y Zeng</strong></p>
+                        <p class="pub-venue">arXiv preprint arXiv:2505.06636</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> —</span>
+                </article>
+
+                <article class="pub animate-on-scroll" data-year="2025">
+                    <span class="pub-year">2025</span>
+                    <div class="pub-info">
+                        <h3>Unveiling Cultural Cognition in AI: A Systematic Investigation of Horizontal-Vertical Individualism-Collectivism Traits in Large Language Models</h3>
+                        <p class="pub-authors">X Tang, <strong>Y Zeng</strong>, F Dong</p>
+                        <p class="pub-venue">Proceedings of the Annual Meeting of the Cognitive Science Society 47</p>
+                    </div>
+                    <span class="pub-cite"><i class="fas fa-quote-right"></i> —</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section section-tinted" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <h2>Research Projects</h2>
+            </div>
             <div class="projects-grid">
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3>Federated Intrusion Detection</h3>
-                    <p>Developed federated learning-based network intrusion detection systems addressing multiple data imbalances, with applications in IoT and robotic things security.</p>
-                    <div class="project-tags">
-                        <span>Federated Learning</span>
-                        <span>Network Security</span>
-                        <span>Deep Learning</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-palette"></i></div>
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon purple"><i class="fas fa-palette"></i></div>
                     <h3>Cultural Fairness in AI</h3>
-                    <p>Quantified and mitigated Orientalist biases in text-to-visual generation models, promoting culturally fair multimodal AI systems. Published at ACM MM 2025.</p>
-                    <div class="project-tags">
-                        <span>AI Fairness</span>
-                        <span>Multimodal</span>
-                        <span>Cultural Bias</span>
-                    </div>
+                    <p>Quantified and mitigated Orientalist biases in text-to-visual generation models. Published at ACM MM 2025.</p>
+                    <div class="proj-tags"><span>AI Fairness</span><span>Multimodal</span><span>Cultural Bias</span></div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-brain"></i></div>
-                    <h3>LLM Cognition & Behavior</h3>
-                    <p>Systematic investigation of cultural cognition, risk propensities, and literary criticism capabilities in large language models through cognitive science frameworks.</p>
-                    <div class="project-tags">
-                        <span>LLM</span>
-                        <span>Cognitive Science</span>
-                        <span>Behavioral Analysis</span>
-                    </div>
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon blue"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Federated Intrusion Detection</h3>
+                    <p>Built federated learning-based NIDS addressing multiple data imbalances for IoT security.</p>
+                    <div class="proj-tags"><span>Federated Learning</span><span>Security</span><span>ICASSP</span></div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-scroll"></i></div>
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon green"><i class="fas fa-brain"></i></div>
+                    <h3>LLM Cognition &amp; Behavior</h3>
+                    <p>Systematic investigation of cultural cognition and risk propensities in large language models.</p>
+                    <div class="proj-tags"><span>LLM</span><span>CogSci</span><span>Behavioral Analysis</span></div>
+                </div>
+
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon amber"><i class="fas fa-scroll"></i></div>
                     <h3>HistoLens</h3>
-                    <p>An LLM-powered framework for multi-layered analysis of historical texts, with a case application on Yantie Lun (盐铁论). Most cited work with 9 citations.</p>
-                    <div class="project-tags">
-                        <span>NLP</span>
-                        <span>Digital Humanities</span>
-                        <span>LLM</span>
-                    </div>
+                    <p>LLM-powered framework for multi-layered analysis of historical texts. Most cited work (9 citations).</p>
+                    <div class="proj-tags"><span>NLP</span><span>Digital Humanities</span><span>LLM</span></div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon rose"><i class="fas fa-chart-line"></i></div>
                     <h3>QuantMCP</h3>
-                    <p>Grounding large language models in verifiable financial reality, bridging the gap between LLM capabilities and real-world financial data verification.</p>
-                    <div class="project-tags">
-                        <span>FinTech</span>
-                        <span>LLM</span>
-                        <span>Verification</span>
-                    </div>
+                    <p>Grounding LLMs in verifiable financial reality, bridging AI capabilities with real-world data.</p>
+                    <div class="proj-tags"><span>FinTech</span><span>LLM</span><span>Verification</span></div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-network-wired"></i></div>
-                    <h3>C²BNVAE & CSAGC-IDS</h3>
-                    <p>Deep generative models for network traffic data generation and dual-module intrusion detection, addressing complex and imbalanced data challenges.</p>
-                    <div class="project-tags">
-                        <span>VAE</span>
-                        <span>Traffic Generation</span>
-                        <span>IDS</span>
-                    </div>
+                <div class="proj-card animate-on-scroll">
+                    <div class="proj-icon teal"><i class="fas fa-network-wired"></i></div>
+                    <h3>C²BNVAE &amp; CSAGC-IDS</h3>
+                    <p>Deep generative models for network traffic data generation and dual-module intrusion detection.</p>
+                    <div class="proj-tags"><span>VAE</span><span>Traffic Gen</span><span>IDS</span></div>
                 </div>
 
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section section-alt" id="contact">
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
         <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <p class="contact-text">Feel free to reach out for collaboration or any questions!</p>
-                <div class="contact-cards">
-                    <a href="mailto:zengyf39@mail2.sysu.edu.cn" class="contact-card">
-                        <i class="fas fa-envelope"></i>
+            <div class="section-header center">
+                <span class="section-tag">05</span>
+                <h2>Get In Touch</h2>
+                <p class="section-desc">Feel free to reach out for collaboration, discussion, or just to say hi!</p>
+            </div>
+            <div class="contact-row">
+                <a href="mailto:zengyf39@mail2.sysu.edu.cn" class="contact-pill">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <small>Email</small>
                         <span>zengyf39@mail2.sysu.edu.cn</span>
-                    </a>
-                    <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" target="_blank" class="contact-card">
-                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                </a>
+                <a href="https://scholar.google.com/citations?user=bUb__kIAAAAJ&hl=en" target="_blank" class="contact-pill">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <small>Scholar</small>
                         <span>Google Scholar</span>
-                    </a>
-                    <a href="https://github.com/yfyifanzeng" target="_blank" class="contact-card">
-                        <i class="fab fa-github"></i>
+                    </div>
+                </a>
+                <a href="https://github.com/zengyfan" target="_blank" class="contact-pill">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <small>Code</small>
                         <span>GitHub</span>
-                    </a>
-                </div>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- ===== Footer ===== -->
     <footer class="footer">
-        <p>&copy; 2025 Yifan Zeng. Built with ❤️</p>
+        <p>© 2025 Yifan Zeng · Built with ❤️</p>
     </footer>
 
     <!-- Back to top -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+    <button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
 
     <script src="script.js"></script>
 </body>
